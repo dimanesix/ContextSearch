@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Отчёты по умолчанию
+context_report.html
+context_report.txt
+
+# C++-версия и её артефакты (не входит в Python-репозиторий)
+cpp/
+
+# IDE
+.idea/
+.vscode/
