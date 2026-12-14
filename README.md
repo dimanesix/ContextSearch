@@ -102,6 +102,11 @@ python context_search_gui.py
 поиска и заголовок HTML-страницы. Поиск выполняется в фоновом потоке, его можно
 остановить; по завершении отчёт открывается кнопкой «Открыть отчёт».
 
+### Готовый exe
+
+Готовый `ContextSearch.exe` для Windows x64 можно скачать на странице
+[Releases](https://github.com/dimanesix/ContextSearch/releases).
+
 ### Сборка автономного exe
 
 ```powershell
